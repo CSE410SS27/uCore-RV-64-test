@@ -3,7 +3,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 
-/// 正确输出：（无报错信息）
+/// Expected output: No error messages.
 /// Test set_priority OK!
 
 int main()

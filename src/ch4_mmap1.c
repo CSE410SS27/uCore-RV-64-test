@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 /*
-理想结果：程序触发访存异常，被杀死。不输出 error 就算过。
+Expected behavior: A memory access fault terminates the process. The test passes if error is not printed.
 */
 
 int main()

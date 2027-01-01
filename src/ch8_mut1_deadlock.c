@@ -3,7 +3,7 @@
 #include <unistd.h>
 
 /*
-理想结果：检测出死锁，第二次 mutex_lock 失败，程序正常结束
+Expected behavior: A deadlock is detected, the second mutex_lock fails, and the program exits normally.
 */
 
 int main()

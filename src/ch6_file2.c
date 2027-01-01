@@ -4,7 +4,7 @@
 #include <string.h>
 #include <unistd.h>
 
-/// 测试 link/unlink，输出　Test link OK! 就算正确。
+/// Test link and unlink. Expected output: Test link OK!
 
 int main()
 {

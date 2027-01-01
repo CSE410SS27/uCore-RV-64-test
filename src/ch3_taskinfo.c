@@ -8,7 +8,7 @@
 #define SYSCALL_GETTIMEOFDAY 169
 #define SYSCALL_TASK_INFO 410
 
-/// 正确输出：（无报错信息）
+/// Expected output: No error messages.
 /// hello task!
 /// Test task info OK!
 
@@ -19,10 +19,10 @@ int main()
 	get_mtime();
 	sleep(500);
 	int64 t2 = get_mtime();
-	// 注意本次 task info 调用也计入内
+	// This task_info call is also included in the count.
 	assert(sys_task_info(&info) == 0);
 	int64 t3 = get_mtime();
-	// sleep 会用到获取时间的系统调用，所以是 <= 而不是 ==
+	// sleep invokes the time-related system call, so use <= instead of ==.
 	assert(3 <= info.syscall_times[SYSCALL_GETTIMEOFDAY]);
 	assert(1 == info.syscall_times[SYSCALL_TASK_INFO]);
 	assert(0 == info.syscall_times[SYSCALL_WRITE]);
@@ -34,7 +34,7 @@ int main()
 
 	puts("hello task!");
 	int64 t4 = get_mtime();
-	// 看看puts的实现，想想为什么 write 调用只有一次
+	// Examine the implementation of puts and explain why write is called only once.
 	assert(sys_task_info(&info) == 0);
 	int64 t5 = get_mtime();
 	assert(5 <= info.syscall_times[SYSCALL_GETTIMEOFDAY]);

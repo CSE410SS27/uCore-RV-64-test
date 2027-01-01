@@ -4,7 +4,7 @@
 #include <string.h>
 #include <unistd.h>
 
-/// 测试大量 open/unlink，输出 Test mass open/unlink OK! 就算正确。
+/// Test repeated open and unlink operations. Expected output: Test mass open/unlink OK!
 
 void repeat(char *target, const char *template, int times)
 {

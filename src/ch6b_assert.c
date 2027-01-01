@@ -4,7 +4,7 @@
 #include <string.h>
 #include <unistd.h>
 
-/// 测试文件基本读写，输出　Test file0 OK! 就算正确。
+/// Test assertion failure using assert() with an intentionally false condition.
 
 int main()
 {

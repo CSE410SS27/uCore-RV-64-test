@@ -2,7 +2,7 @@
 #include <unistd.h>
 
 /*
-理想结果：6个进程退出时，输出 count 基本正比于 priority
+Expected behavior: When all six processes exit, each process's count should be approximately proportional to its priority.
 */
 
 void spin_delay()

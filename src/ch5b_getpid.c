@@ -3,8 +3,8 @@
 #include <unistd.h>
 
 /*
-理想结果：得到进程 pid，注意要关注 pid 是否符合内核逻辑，不要单纯以 Test OK!
-作为判断。
+Expected behavior: Obtain the process ID and verify that it follows the kernel's PID allocation policy.
+Checking for Test OK! alone is insufficient.
 */
 
 int main()

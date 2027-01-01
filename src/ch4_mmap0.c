@@ -4,7 +4,7 @@
 #include <stdio.h>
 
 /*
-理想结果：输出 Test 04_1 OK!
+Expected output: Test 04_1 OK!
 */
 
 int main()

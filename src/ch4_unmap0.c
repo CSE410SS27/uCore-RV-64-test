@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 /*
-理想结果：输出 Test 04_5 ummap OK!
+Expected output: Test 04_5 ummap OK!
 */
 
 int main()

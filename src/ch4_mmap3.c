@@ -4,7 +4,7 @@
 #include <stdlib.h>
 
 /*
-理想结果：对于错误的 mmap 返回 -1，最终输出 Test 04_4 test OK!
+Expected behavior: Invalid mmap calls return -1. The final output is Test 04_4 test OK!
 */
 
 int main()

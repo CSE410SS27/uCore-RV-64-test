@@ -3,7 +3,7 @@
 #include <unistd.h>
 
 /*
-理想结果：生成 MAX_CHILD 个 getpid 的子进程，全部结束后，输出 Test spawn0 OK!
+Expected behavior: Spawn MAX_CHILD child processes running getpid. Print Test spawn0 OK! after all children exit.
 */
 
 const int MAX_CHILD = 40;

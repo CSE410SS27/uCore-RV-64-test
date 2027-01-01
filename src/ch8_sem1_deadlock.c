@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 /*
-理想结果：检测出死锁，至少有一个子进程exit(-1)
+Expected behavior: A deadlock is detected and at least one child process calls exit(-1).
 */
 
 // sem 0: used to sync child thread with main

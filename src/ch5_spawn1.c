@@ -2,9 +2,9 @@
 #include <stdlib.h>
 #include <unistd.h>
 
-/// 程序行为：先后产生 3 个有特定返回值的程序，检查 waitpid 能够获取正确返回值。
+/// Spawn three programs with specific exit statuses and verify that waitpid retrieves them correctly.
 
-/// 理想输出：
+/// Expected output:
 /// new child i
 /// Test wait OK!
 /// Test waitpid OK!

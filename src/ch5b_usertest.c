@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include "usertest.h"
-/// 辅助测例，运行所有其他测例。
+/// Helper test that runs all other test cases.
 
 const char *TESTS[] = {
 	"ch2b_hello_world\0", "ch2b_power\0",	  //"ch2b_write1\0",

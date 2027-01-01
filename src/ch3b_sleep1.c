@@ -2,13 +2,13 @@
 #include <stdio.h>
 #include <unistd.h>
 
-/// 正确输出：（无报错信息）
+/// Expected output: No error messages.
 /// current time_msec = xxx
 /// time_msec = xxx after sleeping 100 ticks, delta = xxx ms!
 /// Test sleep1 passed!
 
-/// 注意不要单纯以 passed! 作为判断，还要注意时间间隔是否真的在 100
-/// 附近，误差要不超过 20%。
+/// In addition to checking for passed!, verify that the time interval is close to 100
+/// with a relative error of no more than 20%.
 
 int main()
 {

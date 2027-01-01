@@ -5,7 +5,7 @@ const int WIDTH = 10;
 const int HEIGHT = 5;
 
 /*
-理想结果：三个程序交替输出 ABC
+Expected behavior: The three programs take turns printing A, B, and C.
 */
 
 int main()

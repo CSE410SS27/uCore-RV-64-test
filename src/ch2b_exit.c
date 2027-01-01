@@ -3,7 +3,7 @@
 
 const int MAGIC = 1234;
 
-/// 正确输出： 不输出 FAIL，以 1234 退出
+/// Expected behavior: Exit with status 1234 without printing FAIL.
 
 int main()
 {

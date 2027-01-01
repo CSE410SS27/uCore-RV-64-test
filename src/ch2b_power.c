@@ -9,7 +9,7 @@ const int P = 3;
 const int STEP = 100000;
 const int MOD = 10007;
 
-/// 正确输出：
+/// Expected output:
 /// 3^10000=5079
 /// 3^20000=8202
 /// 3^30000=8824

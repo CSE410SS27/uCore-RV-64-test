@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <unistd.h>
 
-/// 正确输出：
+/// Expected output:
 /// Hello world from user mode program!
 /// Test hello_world OK!
 

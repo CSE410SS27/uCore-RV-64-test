@@ -2,11 +2,11 @@
 #include <stdlib.h>
 #include <unistd.h>
 
-/// 正确输出：（无报错信息）
+/// Expected output: No error messages.
 /// get_time OK! {...}
 /// Test sleep OK!
 
-/// 注意不要单纯以 OK! 作为判断，还要注意输出时间是否符合实际。
+/// In addition to checking for OK!, verify that the reported time is accurate.
 
 int main()
 {

@@ -4,7 +4,7 @@
 #include <string.h>
 #include <unistd.h>
 
-/// 测试 fstat，输出　Test fstat OK! 就算正确。
+/// Test fstat. Expected output: Test fstat OK!
 
 int main()
 {

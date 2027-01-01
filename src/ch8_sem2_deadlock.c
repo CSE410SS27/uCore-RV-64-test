@@ -3,7 +3,7 @@
 #include <unistd.h>
 
 /*
-理想结果：没有检测出死锁，子进程均 exit(0)
+Expected behavior: No deadlock is detected and all child processes call exit(0).
 */
 
 // sem 0: used to sync child thread with main
